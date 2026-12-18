@@ -144,3 +144,26 @@ git commit -m 'Commit #6 - Reconozco y gestiono mis emociones: Manejo de la frus
 * **Cuando me enfrento a una situación difícil, normalmente…** insisto varias veces sobre el mismo camino intentando resolverlo rápido por mi cuenta.
 * **Mi reacción habitual es…** frustrarme en silencio, perder claridad para pensar en alternativas y cerrarme un poco a pedir ayuda.
 * **Una acción concreta que puedo implementar para gestionar mejor mis emociones es…** aplicar la regla de parar 5 minutos cuando lleve más de 20 o 30 minutos atascado en lo mismo: despejar la mente, resumir el problema en dos líneas y pedir una segunda opinión con calma.
+
+---
+
+## Misión #7 – Cambio de Requerimientos / Mi Versión Profesional | 15 de diciembre (Adaptabilidad – Release 1.0)
+
+```bash
+git commit -m 'Commit #7 - Mi aprendizaje continuo: Dominar Docker, APIs REST y pruebas en 3 meses'
+```
+
+* **¿Qué aprendí?**  
+  Que en la industria del software ninguna tecnología ni requerimiento es definitivo; la ventaja real está en saber aprender rápido y ajustarse sin perder el foco en el objetivo.
+* **¿Cómo lo apliqué?**  
+  Recibí los cambios del taller con disposición para reorganizar el plan inicial y definí una meta realista y medible para los próximos meses.
+* **¿A qué me comprometo?**  
+  A mantener una rutina semanal de práctica autónoma enfocada en construir proyectos reales y no solo ver tutoriales.
+
+**Plan de aprendizaje a 3 meses:**
+* **En los próximos tres meses aprenderé…** a crear y desplegar APIs REST más robustas usando contenedores con **Docker** y buenas prácticas de validación y pruebas automatizadas.
+* **Cómo lo haré (acciones concretas):**
+  1. Estudiar y practicar 4 horas a la semana usando la documentación oficial.
+  2. Contenerizar al menos dos proyectos propios en GitHub con `Dockerfile` y `docker-compose`.
+  3. Escribir pruebas básicas para cada endpoint principal antes de hacer merge a la rama principal.
+  4. Revisar cada fin de mes qué aprendí y qué debo ajustar en mi plan.
