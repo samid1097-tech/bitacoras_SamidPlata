@@ -167,3 +167,20 @@ git commit -m 'Commit #7 - Mi aprendizaje continuo: Dominar Docker, APIs REST y 
   2. Contenerizar al menos dos proyectos propios en GitHub con `Dockerfile` y `docker-compose`.
   3. Escribir pruebas básicas para cada endpoint principal antes de hacer merge a la rama principal.
   4. Revisar cada fin de mes qué aprendí y qué debo ajustar en mi plan.
+
+---
+
+```bash
+git commit -m 'Commit #8 - Mi versión profesional: Integración de habilidades blandas para la etapa productiva'
+```
+
+* **¿Qué aprendí?**  
+  Que en un proceso de selección y en el trabajo diario no solo evalúan si sabes programar, sino cómo actúas cuando no sabes algo, cómo tratas a tu equipo y qué tan confiable eres bajo cambios y presión.
+* **¿Cómo lo apliqué?**  
+  En la simulación de selección laboral integré las siete habilidades trabajadas, cuidando responder con honestidad, estructura y actitud abierta a la retroalimentación.
+* **¿A qué me comprometo?**  
+  A entrar a mi etapa productiva con humildad para aprender de quienes tienen más experiencia, responsabilidad con mis entregas y disposición constante para sumar al equipo.
+
+**Reflexión final:**
+* **Desempeño y aprendizajes identificados:** Pude notar un avance claro en cómo comunico mis ideas, cómo manejo los imprevistos y cómo me apoyo en el equipo en lugar de trabajar de forma aislada.
+* **Aporte a mi etapa productiva:** La combinación de ética, liderazgo sin cargo, trabajo en equipo, comunicación clara, resolución estructurada de problemas, gestión emocional y adaptabilidad me dará bases sólidas para integrarme rápido a un entorno real, aportar soluciones confiables y crecer como profesional desde el primer día.
