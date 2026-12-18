@@ -123,3 +123,24 @@ git commit -m 'Commit #5 - Resolver para avanzar: Pensamiento lógico y diagnós
   Aprendí que dividir un problema grande en partes verificables y escuchar distintos puntos de vista permite encontrar la causa real mucho más rápido que trabajar aislado.
 * **¿Cómo lo aplicaré?**  
   En mi etapa productiva, ante cualquier error o cuello de botella, primero delimitaré qué se espera que ocurra versus qué está pasando realmente, revisaré logs o evidencias, probaré una hipótesis a la vez y documentaré la solución final para que el equipo no vuelva a perder tiempo si el fallo se repite.
+
+---
+
+## Misión #6 – Emociones en Juego: Siente, Decide y Actúa | 14 de diciembre (Inteligencia emocional)
+
+```bash
+git commit -m 'Commit #6 - Reconozco y gestiono mis emociones: Manejo de la frustración ante bloqueos'
+```
+
+* **¿Qué aprendí?**  
+  Que la frustración ante un error que no sale o un cambio de última hora es normal, pero actuar desde el desespero solo empeora las decisiones y el ambiente con el equipo.
+* **¿Cómo lo apliqué?**  
+  Identifiqué qué situaciones durante la dinámica me generan más estrés o impaciencia y cómo eso se refleja en mi forma de responder.
+* **¿A qué me comprometo?**  
+  A reconocer cuándo estoy bloqueado emocionalmente o saturado y tomar un respiro corto antes de seguir intentando a la fuerza o contestar a un compañero.
+
+**Reflexión y compromiso emocional:**
+* **Situación, emoción o comportamiento identificado:** Identifiqué la impaciencia y el bloqueo que siento cuando una tarea no avanza como planeaba o cuando aparece un error repetitivo justo antes de entregar.
+* **Cuando me enfrento a una situación difícil, normalmente…** insisto varias veces sobre el mismo camino intentando resolverlo rápido por mi cuenta.
+* **Mi reacción habitual es…** frustrarme en silencio, perder claridad para pensar en alternativas y cerrarme un poco a pedir ayuda.
+* **Una acción concreta que puedo implementar para gestionar mejor mis emociones es…** aplicar la regla de parar 5 minutos cuando lleve más de 20 o 30 minutos atascado en lo mismo: despejar la mente, resumir el problema en dos líneas y pedir una segunda opinión con calma.
