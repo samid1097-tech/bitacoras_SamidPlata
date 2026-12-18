@@ -58,3 +58,24 @@ git commit -m 'Commit #2 - Liderar sin tener un cargo: Desbloqueo técnico y coo
 * **Situación:** En la etapa productiva, el equipo debe conectar el frontend con un servicio o API nueva, pero nadie se ha puesto de acuerdo en el formato de los datos ni en qué casos de error se van a manejar, lo que está frenando a todos.
 * **Qué haría:** Propondría una reunión corta de 10 minutos para definir un contrato básico de endpoints y respuestas JSON, escribiría los acuerdos en un documento compartido (o en el issue del repositorio) y consultaría con cada compañero si ese esquema le funciona para empezar a avanzar en paralelo sin esperar al otro.
 * **Tipo de liderazgo:** **Liderazgo colaborativo y pragmático**, enfocado en generar acuerdos claros, destrabar el flujo de trabajo y facilitar la autonomía de cada integrante.
+
+---
+
+## Misión #3 – Daily y Retrospectiva | 9 de diciembre (Trabajo en equipo)
+
+```bash
+git commit -m 'Commit #3 - Coevaluación y trabajo en equipo: Participación, escucha activa y mejora colectiva'
+```
+
+* **¿Qué aprendí?**  
+  Que una *Daily* efectiva no es un reporte para quedar bien, sino una herramienta rápida para pedir ayuda a tiempo; y que en la *Retrospectiva* lo importante es corregir el proceso, no buscar culpables.
+* **¿Cómo lo apliqué?**  
+  Cumplí mi rol en la sesión respetando el turno de palabra, escuchando los bloqueos de los demás y proponiendo ajustes realistas para mejorar la coordinación del equipo.
+* **¿A qué me comprometo?**  
+  A comunicar mis impedimentos desde el primer momento en que se presenten y a dar retroalimentación siempre enfocada en los hechos y en cómo mejorar.
+
+**Coevaluación y reflexión desde mi rol:**
+* **¿Qué aporté al equipo?**  
+  Aporté disposición para resolver pendientes, enfoque en mantener el ritmo de las actividades y respeto por las ideas de mis compañeros, buscando siempre acuerdos prácticos para cumplir la meta común.
+* **¿Qué debo mejorar para contribuir mejor al trabajo colectivo?**  
+  Necesito mejorar en participar más activamente cuando no estoy totalmente seguro de una idea, en lugar de quedarme callado hasta tenerla perfecta, y en hacer seguimiento más cercano a las tareas que dependen de otra persona.
