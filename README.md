@@ -38,3 +38,23 @@ git commit -m 'Commit #1 - Commit Ético: Honestidad en pruebas y respeto por la
    *Qué haré:* Cada vez que integre una librería, script o fragmento de código externo, revisaré su licencia y dejaré constancia de la fuente en la documentación o en los comentarios correspondientes.  
    *Situación:* Al implementar utilidades, consumir paquetes o resolver errores apoyándome en documentación pública.  
    *Cómo se comprueba:* Mediante la revisión del historial de commits, archivo de dependencias y `README.md` del proyecto.
+
+---
+
+## Misión #2 – Tech Lead por un día | 7 de diciembre (Liderazgo)
+
+```bash
+git commit -m 'Commit #2 - Liderar sin tener un cargo: Desbloqueo técnico y coordinación en equipo'
+```
+
+* **¿Qué aprendí?**  
+  Que liderar no es dar órdenes ni ser el que más sabe de un tema; es ayudar a que el grupo no se quede estancado cuando aparece un problema o una decisión pendiente.
+* **¿Cómo lo apliqué?**  
+  En la dinámica ayudé a aterrizar ideas en pasos concretos, procurando que todos tuvieran claro qué se estaba resolviendo y cuál era el siguiente movimiento.
+* **¿A qué me comprometo?**  
+  A tomar la iniciativa para proponer soluciones y coordinar esfuerzos cuando detecte desorden o bloqueos, manteniendo siempre el respeto por el rol de los demás.
+
+**Situación, acción y tipo de liderazgo:**
+* **Situación:** En la etapa productiva, el equipo debe conectar el frontend con un servicio o API nueva, pero nadie se ha puesto de acuerdo en el formato de los datos ni en qué casos de error se van a manejar, lo que está frenando a todos.
+* **Qué haría:** Propondría una reunión corta de 10 minutos para definir un contrato básico de endpoints y respuestas JSON, escribiría los acuerdos en un documento compartido (o en el issue del repositorio) y consultaría con cada compañero si ese esquema le funciona para empezar a avanzar en paralelo sin esperar al otro.
+* **Tipo de liderazgo:** **Liderazgo colaborativo y pragmático**, enfocado en generar acuerdos claros, destrabar el flujo de trabajo y facilitar la autonomía de cada integrante.
