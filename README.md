@@ -79,3 +79,26 @@ git commit -m 'Commit #3 - Coevaluación y trabajo en equipo: Participación, es
   Aporté disposición para resolver pendientes, enfoque en mantener el ritmo de las actividades y respeto por las ideas de mis compañeros, buscando siempre acuerdos prácticos para cumplir la meta común.
 * **¿Qué debo mejorar para contribuir mejor al trabajo colectivo?**  
   Necesito mejorar en participar más activamente cuando no estoy totalmente seguro de una idea, en lugar de quedarme callado hasta tenerla perfecta, y en hacer seguimiento más cercano a las tareas que dependen de otra persona.
+
+---
+
+## Misión #4 – Traducir Código a Personas | 10 de diciembre (Comunicación eficaz)
+
+```bash
+git commit -m 'Commit #4 - Mi comunicación profesional: Claridad con usuarios y precisión con el equipo'
+```
+
+* **¿Qué aprendí?**  
+  Que explicar tecnología en lenguaje sencillo no es restarle valor técnico a mi trabajo, sino hacerlo útil para quien toma decisiones o utiliza el producto.
+* **¿Cómo lo apliqué?**  
+  Practiqué explicar fallos y soluciones evitando palabras excesivamente técnicas, enfocándome primero en qué ocurrió, cómo afecta al usuario y cuánto tomará resolverlo.
+* **¿A qué me comprometo?**  
+  A adaptar siempre mi explicación a la persona que tengo enfrente y a confirmar que ambos entendimos lo mismo antes de dar por cerrada una conversación.
+
+**Qué cambiaré y acciones concretas:**
+* **Con clientes o usuarios no técnicos:**  
+  *Cambio:* Dejaré de explicar el error desde el código o el servidor y lo explicaré desde el impacto real y la solución.  
+  *Acción concreta:* Escribir siempre un cierre breve con: **qué pasó en palabras simples, qué estamos haciendo y cuándo habrá actualización**.
+* **Con compañeros de trabajo:**  
+  *Cambio:* Evitaré mensajes incompletos o sin contexto cuando pida revisión o ayuda.  
+  *Acción concreta:* Cada vez que reporte un bug o solicite apoyo en un PR, adjuntaré los pasos para reproducirlo, el mensaje de error exacto y qué intenté antes de preguntar.
