@@ -102,3 +102,24 @@ git commit -m 'Commit #4 - Mi comunicación profesional: Claridad con usuarios y
 * **Con compañeros de trabajo:**  
   *Cambio:* Evitaré mensajes incompletos o sin contexto cuando pida revisión o ayuda.  
   *Acción concreta:* Cada vez que reporte un bug o solicite apoyo en un PR, adjuntaré los pasos para reproducirlo, el mensaje de error exacto y qué intenté antes de preguntar.
+
+---
+
+## Misión #5 – Debugging de la Vida Real | 11 de diciembre (Resolución de problemas)
+
+```bash
+git commit -m 'Commit #5 - Resolver para avanzar: Pensamiento lógico y diagnóstico colaborativo'
+```
+
+* **¿Qué aprendí?**  
+  Que cuando se trabaja bajo presión es muy fácil cambiar varias cosas a la vez y perder el rastro de qué causó o arregló el problema. Ir paso a paso en equipo ahorra mucho tiempo.
+* **¿Cómo lo apliqué?**  
+  Durante el taller analicé los casos propuestos junto con mi equipo, contrastando opiniones y descartando hipótesis con argumentos antes de elegir la solución.
+* **¿A qué me comprometo?**  
+  A no adivinar ni aplicar parches temporales sin entender la causa raíz, y a compartir lo que ya probé cuando escale un problema.
+
+**Respuestas clave:**
+* **¿Qué aprendí?**  
+  Aprendí que dividir un problema grande en partes verificables y escuchar distintos puntos de vista permite encontrar la causa real mucho más rápido que trabajar aislado.
+* **¿Cómo lo aplicaré?**  
+  En mi etapa productiva, ante cualquier error o cuello de botella, primero delimitaré qué se espera que ocurra versus qué está pasando realmente, revisaré logs o evidencias, probaré una hipótesis a la vez y documentaré la solución final para que el equipo no vuelva a perder tiempo si el fallo se repite.
